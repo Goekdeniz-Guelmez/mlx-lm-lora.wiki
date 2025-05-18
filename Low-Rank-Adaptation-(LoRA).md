@@ -7,11 +7,13 @@ LoRA (Low-Rank Adaptation) adds trainable low-rank “adapter” matrices into a
 
 ## For example:
 
+```shell
 mlx_lm_lora.train \
   --model mlx-community/Josiefied-Qwen3-8B-abliterated-v1-4bit \
   --train \
   --data mlx-community/wikisql \
   --iters 800 \
   --lora-r 8 --lora-alpha 32 (doesn't work for now)
+```
 
 This fine-tunes my Josiefied-Qwen3-8B-abliterated-v1-4bit on the wikisql dataset with LoRA. Results are saved under adapters/ by default. You can later fuse adapters or continue training using MLX-LM.
