@@ -5,7 +5,7 @@ LoRA (Low-Rank Adaptation) adds trainable low-rank “adapter” matrices into a
 - How it works: We freeze the base model and learn two low‑rank matrices A (down-projection) and B (up-projection) so that during forward passes the weight update BA is added to the frozen weight. Inference uses the merged weights, so there is no extra latency.
 - Command-line: By default mlx_lm_lora.train runs LoRA. You can explicitly set --train-type lora, though it’s the default.
 
-## For example:
+## Example:
 
 ```shell
 mlx_lm_lora.train \
