@@ -1,6 +1,6 @@
 # Tips and Tricks
 
-- Apple Silicon best practices: MLX and PyTorch support GPU (MPS) on Apple chips. To reduce memory usage on Mac, use smaller --batch-size or lower precision. The default precision is bfloat16 on MLX which is often optimal. If memory is tight, turn on gradient checkpointing:
+- Apple Silicon best practices: MLX and PyTorch support GPU (MPS) on Apple chips. To reduce memory usage on Mac, use smaller `--batch-size` or lower precision. The default precision is bfloat16 on MLX which is often optimal. If memory is tight, turn on gradient checkpointing:
 
 `--grad-checkpoint`
 
