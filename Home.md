@@ -33,6 +33,8 @@ LoRA (default), DoRA, and Full. These are set with --train-type lora|dora|full. 
 - `cpo` (Contrastive Preference Optimization),
 - `orpo` (Odds Ratio Preference Optimization),
 - `grpo` (Group Relative Policy Optimization).
+- `online dpo` (Online Direct Preference Optimization).
+- `xpo` (Exploratory Preference Optimization).
 
 These are set via `--train-mode sft|dpo|cpo|orpo|grpo`. Each mode uses different loss/objective (detailed below).
 
